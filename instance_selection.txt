@@ -1,0 +1,15 @@
+The letter m- refers to the instance family (eg. , general purpose, computed optimized, etc.)
+
+The number 5- indicates the generation of the instance. AWS continually releases new generations with improve performance and efficiency.
+
+The term 2xlarge: defines the size and capacity of the instance, which determines the number of vCPUs, RAM, and networking power.
+
+
+
+The Startup Web Server: You need a balanced mix of compute, memory, and networking for a small student or medium-sized project. Which instance category do you use, and which specific instance family/tier is available under the AWS Free Tier for learning? t2.micro. other instances from the t family. Compute Optimized Instance.
+
+
+The High-Speed BI Reporting Engine: A Business Intelligence application needs to connect to direct databases, perform massive data imports, and manipulate data locally in real time. Which instance category optimizes this workflow, and why is high memory capacity critical here? Memory Optimized Instances.
+
+
+The High-Concurrency Ticketing Platform: A concert ticketing system experiences massive, sudden spikes with millions of simultaneous transactional requests when sales open. Which instance category provides the disk throughput and IOPS required to keep the system from crashing? Storage Optimized Instance.
